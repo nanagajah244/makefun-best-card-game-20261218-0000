@@ -1,0 +1,30 @@
+/* Emberfall Duels: full-window stage, canvas scaled to fit, no external assets. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0d0714;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 42%, #2e1a24 0%, #140a18 62%, #0d0714 100%);
+}
+
+#game {
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 2px rgba(255, 217, 138, 0.25);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
